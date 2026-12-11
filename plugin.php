@@ -142,6 +142,9 @@ class Plugin {
 		// Extensions Base
 		require WPR_ADDONS_PATH . 'extensions/wpr-extensions-base.php';
 
+		// Drop visibility-gated and password-protected text from stored post_content.
+		require WPR_ADDONS_PATH . 'includes/display-conditions/class-restricted-plain-text.php';
+
 		// Particles
 		if ( 'on' === $this->wpr_get_extension_option( 'wpr-particles' ) ) {
 			require WPR_ADDONS_PATH . 'extensions/wpr-particles.php';
@@ -724,7 +727,7 @@ class Plugin {
 				'jquery',
 				'imagesloaded'
 			],
-			'3.0.8',
+			'3.0.9',
 			true
 		);
 
@@ -796,7 +799,7 @@ class Plugin {
 			'wpr-lottie-animations',
 			WPR_ADDONS_URL . 'assets/js/lib/lottie/lottie.min.js',
 			[],
-			'5.8.0',
+			'5.12.2',
 			true
 		);
 

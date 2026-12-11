@@ -7,7 +7,7 @@
  * Version: 1.7.1070
  * License: GPLv3
  * Author URI: https://royal-elementor-addons.com/
- * Elementor tested up to: 4.3.5
+ * Elementor tested up to: 4.3.6
  * Elementor Pro tested up to: 4.3.2
  *
  * Text Domain: wpr-addons
